@@ -1,0 +1,32 @@
+{
+  "name": "@zigma/agent-sdk",
+  "version": "1.0.0",
+  "description": "OpenClaw-style SDK for AI agents to trade on Zigma Platform",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "zigma",
+    "agent",
+    "sdk",
+    "polymarket",
+    "trading"
+  ],
+  "author": "Zigma Team",
+  "license": "MIT",
+  "dependencies": {
+    "@zigma/shared": "workspace:*",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^4.0.18"
+  }
+}

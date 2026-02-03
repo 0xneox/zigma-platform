@@ -1,0 +1,23 @@
+{
+  "name": "@zigma/shared",
+  "version": "1.0.0",
+  "description": "Shared types and utilities for Zigma Platform",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "keywords": ["zigma", "types", "shared"],
+  "author": "Zigma Team",
+  "license": "MIT",
+  "dependencies": {
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
